@@ -2,6 +2,6 @@
 
 # Syrac-Logger
 
-This repository contains firmware updates and instructions for the Syrac gps Loggers.  
-Software by Jan Heynen. The software contained is the same as the ones in the ESP-GPS project repository (https://github.com/RP6conrad/ESP-GPS-Logger), but here you will find the correspondance to the different Syrac Logger versions and their user manuals.
+This repository contains firmware updates and instructions for the Syrac GPS Loggers.  
+Software developed by Jan Heynen. The software contained is the same as the ones in the ESP-GPS project repository (https://github.com/RP6conrad/ESP-GPS-Logger), but here you will find the correspondence to the different Syrac Logger versions and their user manuals.
 
