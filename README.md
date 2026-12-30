@@ -1,4 +1,5 @@
-<img width="2800" height="1575" alt="p6" src="https://github.com/user-attachments/assets/33808047-7d87-40ee-9771-4a6b2705795d" />
+<img width="800" height="450" alt="p6sm" src="https://github.com/user-attachments/assets/e6017e22-d876-4f75-8c20-29e89d5b9f9e" />
+
 # Syrac-Logger
 
 This repository contains Software and instructions for the Syrac Loggers.
